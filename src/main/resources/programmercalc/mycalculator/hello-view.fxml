@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+        <?import javafx.geometry.Insets?>
+        <?import javafx.scene.control.*?>
+        <?import javafx.scene.layout.*?>
+
+<VBox spacing="10" alignment="CENTER"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="programmercalc.mycalculator.HelloController">
+
+<padding>
+    <Insets top="15" right="15" bottom="15" left="15"/>
+</padding>
+
+<!-- Title -->
+<Label text="Programmer Calculator" style="-fx-font-size:18; -fx-font-weight:bold;"/>
+
+<!-- Display -->
+<TextField fx:id="display" editable="false" prefHeight="40"/>
+
+<!-- Base display -->
+    <GridPane hgap="10" vgap="5">
+
+        <Label text="HEX:" GridPane.rowIndex="0"/>
+        <Label fx:id="hexLabel" text="0" GridPane.columnIndex="1"/>
+
+        <Label text="DEC:" GridPane.rowIndex="1"/>
+        <Label fx:id="decLabel" text="0" GridPane.columnIndex="1"/>
+
+        <Label text="OCT:" GridPane.rowIndex="2"/>
+        <Label fx:id="octLabel" text="0" GridPane.columnIndex="1"/>
+
+        <Label text="BIN:" GridPane.rowIndex="3"/>
+        <Label fx:id="binLabel" text="0" GridPane.columnIndex="1"/>
+
+    </GridPane>
+<!-- Buttons -->
+<GridPane hgap="10" vgap="10">
+
+    <!-- Row 1 -->
+    <Button text="7" onAction="#handleNumber" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+    <Button text="8" onAction="#handleNumber" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+    <Button text="9" onAction="#handleNumber" GridPane.rowIndex="0" GridPane.columnIndex="2"/>
+    <Button text="AND" onAction="#handleOperator" GridPane.rowIndex="0" GridPane.columnIndex="3"/>
+
+    <!-- Row 2 -->
+    <Button text="4" onAction="#handleNumber" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+    <Button text="5" onAction="#handleNumber" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+    <Button text="6" onAction="#handleNumber" GridPane.rowIndex="1" GridPane.columnIndex="2"/>
+    <Button text="OR" onAction="#handleOperator" GridPane.rowIndex="1" GridPane.columnIndex="3"/>
+
+    <!-- Row 3 -->
+    <Button text="1" onAction="#handleNumber" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+    <Button text="2" onAction="#handleNumber" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+    <Button text="3" onAction="#handleNumber" GridPane.rowIndex="2" GridPane.columnIndex="2"/>
+    <Button text="XOR" onAction="#handleOperator" GridPane.rowIndex="2" GridPane.columnIndex="3"/>
+
+    <!-- Row 4 -->
+    <Button text="0" onAction="#handleNumber" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+    <Button text="CLR" onAction="#handleClear" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+    <Button text="&lt;&lt;" onAction="#handleOperator" GridPane.rowIndex="3" GridPane.columnIndex="2"/>
+    <Button text="&gt;&gt;" onAction="#handleOperator" GridPane.rowIndex="3" GridPane.columnIndex="3"/>
+
+    <!-- Equals -->
+    <Button text="=" onAction="#handleEquals"
+            GridPane.rowIndex="4" GridPane.columnIndex="0"
+            GridPane.columnSpan="4"/>
+
+</GridPane>
+
+</VBox>
